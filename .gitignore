@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.venv
+venv/
+ENV/
+env/
+
+# Letta
+.letta/
+letta_config.json
+*.letta.db
+
+# Audio files
+*.wav
+*.mp3
+*.aiff
+*.flac
+*.ogg
+*.m4a
+
+# SuperCollider
+*.sc~
+*.scd~
+
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.wasm
+pkg/
+
+# Node.js / Web
+node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+out/
+dist/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Build artifacts
+*.o
+*.a
+*.dylib
+*.dll
+*.exe
+
+# Project specific
+experiments/
+generated_sounds/
+sound_library/

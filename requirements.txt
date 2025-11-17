@@ -1,0 +1,35 @@
+# Letta Agent Framework
+letta>=0.5.0
+
+# Audio Processing
+librosa>=0.10.0
+soundfile>=0.12.0
+scipy>=1.11.0
+numpy>=1.24.0
+
+# SuperCollider Python Integration
+python-supercollider>=0.0.1
+supercollider>=0.0.3
+
+# Audio Analysis & Features
+essentia>=2.1b6.dev1110
+aubio>=0.4.9
+
+# ML & Embeddings
+sentence-transformers>=2.2.0
+torch>=2.0.0
+
+# Data & Utils
+pydantic>=2.0.0
+python-dotenv>=1.0.0
+aiofiles>=23.0.0
+
+# Web/API (for WASM integration)
+fastapi>=0.104.0
+uvicorn>=0.24.0
+websockets>=12.0
+
+# Development
+pytest>=7.4.0
+black>=23.0.0
+ruff>=0.1.0
