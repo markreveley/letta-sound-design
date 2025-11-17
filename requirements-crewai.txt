@@ -1,0 +1,5 @@
+# CrewAI-specific dependencies
+crewai>=0.28.0
+crewai-tools>=0.2.0
+langchain-openai>=0.0.5
+openai>=1.0.0

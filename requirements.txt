@@ -1,35 +1,39 @@
-# Letta Agent Framework
-letta>=0.5.0
+# Core dependencies for all frameworks
 
-# Audio Processing
-librosa>=0.10.0
-soundfile>=0.12.0
-scipy>=1.11.0
-numpy>=1.24.0
+# OpenAI
+openai>=1.0.0
 
-# SuperCollider Python Integration
-python-supercollider>=0.0.1
-supercollider>=0.0.3
+# Anthropic
+anthropic>=0.8.0
 
-# Audio Analysis & Features
-essentia>=2.1b6.dev1110
-aubio>=0.4.9
+# Letta
+letta>=0.3.0
 
-# ML & Embeddings
-sentence-transformers>=2.2.0
-torch>=2.0.0
+# smolagents (HuggingFace)
+smolagents>=0.1.0
 
-# Data & Utils
-pydantic>=2.0.0
+# LangChain
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.20
+
+# LlamaIndex
+llama-index>=0.9.0
+llama-index-llms-openai>=0.1.0
+llama-index-embeddings-openai>=0.1.0
+
+# CrewAI
+crewai>=0.28.0
+crewai-tools>=0.2.0
+
+# AutoGen
+pyautogen>=0.2.0
+
+# Vector stores (for RAG examples)
+chromadb>=0.4.0
+# pinecone-client>=3.0.0  # Optional
+# weaviate-client>=3.0.0  # Optional
+
+# Utilities
+requests>=2.31.0
 python-dotenv>=1.0.0
-aiofiles>=23.0.0
-
-# Web/API (for WASM integration)
-fastapi>=0.104.0
-uvicorn>=0.24.0
-websockets>=12.0
-
-# Development
-pytest>=7.4.0
-black>=23.0.0
-ruff>=0.1.0
